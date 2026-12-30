@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/*all بداية ال */
+
+body{
+    display: flex;
+    min-width: 100%;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+
+}
+.all{
+    background-color: #F4FBFF;
+    text-align: center;
+    padding: 48px 40px 32px 40px;
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+    align-items: center;
+    /* ذكاء اصطناعي */
+    justify-items: center;
+    border-radius: 100px;
+    /* height: 100vh; */
+}
+
+span{
+    align-items: center;
+    background-color: #D9F1FD;
+    padding: 6px 12px;
+    color: #0578B7;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 999px;
+    width: 85px;
+    height: 28px;
+}
+
+h2{
+    font-size: 28px;
+    font-weight: 600;
+    color: #02112C;
+}
+
+p{
+    font-size: 15px;
+    font-weight: 400; 
+    color: #3D5D7D;
+}
+
+/* all نهاية ال  */
+
+/*bad بداية ال */
+
+.bad{
+    background-color: #FFFFFF;
+    border: 1px solid #C7E2F2;
+    border-radius: 20px;
+    padding: 32PX;
+    width: 360px;
+    display: grid;
+    gap: 20PX;
+    margin-bottom: 100px;
+}
+
+.bad h3{
+    font-size: 20px;
+    font-weight: 700;
+    color: #02112C;
+}
+
+.btn{
+    border: 1.5px solid #0578B7;
+    border-radius: 12px;
+    padding: 12px 24px;
+    background-color: #0578B7;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+.btmsum{
+    background-color: #0578B7;
+    color: #FFFFFF;
+}
+
+button:hover{
+    background-color: #C7E2F2;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.fot{
+    color: #3D5D7D;
+    border: none;
+    font-size: 15px;
+}
+
+.fa-solid.fa-circle{
+    color: #e29f25;
+    font-size: 8px;
+}
+
+/*bad نهاية ال  */
+
+.dark .all{
+    background-color: #02112C;
+}
+
+.dark .all h2{
+    color: #FFFFFF;
+}
+
+.dark .bad{
+    background-color: #011755;
+}
+
+.dark .bad h3{
+    color: #FFFFFF;
+}
